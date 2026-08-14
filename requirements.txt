@@ -1,0 +1,9 @@
+# Chaîne Data / Machine Learning — profils de risque routier
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+matplotlib>=3.7
+joblib>=1.3
+
+# Lecture des fichiers XLSX officiels NARSA
+openpyxl>=3.1

@@ -1,0 +1,18 @@
+# Environnements
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets — ne doivent jamais être versionnés
+.env
+*.key
+*.pem
+
+# Fichiers officiels NARSA : déposés localement, non redistribués
+data/official/*.xlsx
+data/official/*.xls
+
+# Système
+.DS_Store
+Thumbs.db

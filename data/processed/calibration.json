@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-08-14T11:41:28.413639+00:00",
+  "source_files": [],
+  "indicators_detected": [],
+  "note": "Calibrage renseigné automatiquement lorsque des fichiers officiels sont présents. Les totaux doivent être vérifiés manuellement avant publication.",
+  "feasibility": {
+    "total_rows": 0,
+    "numeric_indicators": [],
+    "granularities": [],
+    "min_rows_required": 60,
+    "min_features_required": 3,
+    "feasible": false
+  }
+}

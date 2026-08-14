@@ -1,0 +1,73 @@
+{
+  "data_source": "synthetic",
+  "observations": 576,
+  "features": [
+    "derived_mortality_rate",
+    "derived_severity_rate",
+    "derived_serious_share",
+    "derived_non_urban_share",
+    "derived_accidents_per_10k_vehicles",
+    "derived_victims_per_accident"
+  ],
+  "k_tested": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "inertias": [
+    1039.4681789246197,
+    631.7665056956439,
+    488.155078341284,
+    416.33589606555324,
+    377.9236324995503,
+    343.6065977411575,
+    314.6418087115556
+  ],
+  "silhouettes": [
+    0.5968463928529211,
+    0.5433242391460331,
+    0.45020882821381947,
+    0.4489934413984717,
+    0.444040401637633,
+    0.3670713730962215,
+    0.26596737086456873
+  ],
+  "k_selected": 3,
+  "k_selection_reason": "meilleur score de silhouette dans la plage interprétable 3–5 (k=2 obtient 0.597 mais produit des profils moins lisibles)",
+  "silhouette_selected": 0.5433242391460331,
+  "random_state": 42,
+  "pca_explained_variance": [
+    0.855338906588236,
+    0.05927744664986054
+  ],
+  "clusters": {
+    "1": {
+      "cluster_label": "Profil intermédiaire",
+      "observations": "mortalité 3.67 décès pour 100 accidents (en dessous de la moyenne) ; gravité 8.4 % des victimes (en dessous de la moyenne) ; part hors agglomération 33 % (en dessous de la moyenne) ; exposition 18.9 accidents pour 10 000 véhicules (proche de la moyenne)",
+      "interpretation": "Profil intermédiaire : ni le plus sévère ni le plus favorable.",
+      "decision_support": "Suivre l'évolution dans le temps ; une dérive vers le profil le plus sévère mériterait un examen.",
+      "risk_rank": "2",
+      "observations_count": 195
+    },
+    "2": {
+      "cluster_label": "Gravité élevée hors agglomération",
+      "observations": "mortalité 7.17 décès pour 100 accidents (au-dessus de la moyenne) ; gravité 13.8 % des victimes (très au-dessus de la moyenne) ; part hors agglomération 60 % (très au-dessus de la moyenne) ; exposition 13.4 accidents pour 10 000 véhicules (en dessous de la moyenne)",
+      "interpretation": "Profil le plus sévère de la partition : à surveiller en priorité.",
+      "decision_support": "Examiner en priorité les axes concernés et vérifier, avec les services compétents, si une action de terrain est justifiée.",
+      "risk_rank": "1",
+      "observations_count": 238
+    },
+    "3": {
+      "cluster_label": "Accidents urbains nombreux, gravité contenue",
+      "observations": "mortalité 2.05 décès pour 100 accidents (très en dessous de la moyenne) ; gravité 5.4 % des victimes (très en dessous de la moyenne) ; part hors agglomération 12 % (très en dessous de la moyenne) ; exposition 26.0 accidents pour 10 000 véhicules (très au-dessus de la moyenne)",
+      "interpretation": "Profil le moins sévère : les accidents y sont moins souvent mortels.",
+      "decision_support": "Aucune priorité particulière suggérée par ce profil ; maintenir le suivi habituel.",
+      "risk_rank": "3",
+      "observations_count": 143
+    }
+  }
+}

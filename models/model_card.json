@@ -1,0 +1,53 @@
+{
+  "modele": "KMeans (scikit-learn)",
+  "objectif": "Regrouper des observations de sécurité routière en profils de risque interprétables.",
+  "type": "apprentissage non supervisé (partitionnement)",
+  "entraine_le": "2026-08-14 11:45 UTC",
+  "donnees_entrainement": {
+    "source": "synthetic",
+    "observations": 576,
+    "granularite": "année × mois × région",
+    "avertissement": "Données synthétiques de démonstration : ne pas présenter comme des statistiques NARSA."
+  },
+  "features": [
+    "derived_mortality_rate",
+    "derived_severity_rate",
+    "derived_serious_share",
+    "derived_non_urban_share",
+    "derived_accidents_per_10k_vehicles",
+    "derived_victims_per_accident"
+  ],
+  "pretraitement": "StandardScaler ajusté sur les données d'entraînement (scaler.joblib)",
+  "hyperparametres": {
+    "n_clusters": 3,
+    "random_state": 42,
+    "n_init": 20
+  },
+  "performance": {
+    "silhouette": 0.5433,
+    "inertie": 631.77
+  },
+  "clusters": {
+    "1": {
+      "label": "Profil intermédiaire",
+      "observations": 195,
+      "rang_de_risque": 2
+    },
+    "2": {
+      "label": "Gravité élevée hors agglomération",
+      "observations": 238,
+      "rang_de_risque": 1
+    },
+    "3": {
+      "label": "Accidents urbains nombreux, gravité contenue",
+      "observations": 143,
+      "rang_de_risque": 3
+    }
+  },
+  "limites": [
+    "Le modèle décrit, il ne prédit pas.",
+    "Les profils dépendent des variables et du k retenus.",
+    "Un profil sévère signale une situation à examiner, jamais une cause ni une responsabilité."
+  ],
+  "utilisation": "Voir predict.py : charger scaler.joblib puis kmeans_model.joblib, appliquer dans cet ordre."
+}

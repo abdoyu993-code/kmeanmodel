@@ -1,0 +1,577 @@
+year,month,region,accidents,victims,deaths,serious_injuries,minor_injuries,urban_accidents,non_urban_accidents,vehicle_fleet,territory_archetype,data_source
+2021,1,Casablanca-Settat,2192,2819,32,101,2686,2014,178,902000,urbain_dense,synthetic
+2021,2,Casablanca-Settat,2203,2725,55,96,2574,1934,269,902000,urbain_dense,synthetic
+2021,3,Casablanca-Settat,2168,2832,49,104,2679,2060,108,902000,urbain_dense,synthetic
+2021,4,Casablanca-Settat,2181,2914,46,121,2747,1982,199,902000,urbain_dense,synthetic
+2021,5,Casablanca-Settat,2569,3400,61,140,3199,2293,276,902000,urbain_dense,synthetic
+2021,6,Casablanca-Settat,2589,3507,42,128,3337,2240,349,902000,urbain_dense,synthetic
+2021,7,Casablanca-Settat,2676,3378,52,122,3204,2205,471,902000,urbain_dense,synthetic
+2021,8,Casablanca-Settat,2341,3077,47,111,2919,1992,349,902000,urbain_dense,synthetic
+2021,9,Casablanca-Settat,2302,3001,44,128,2829,1983,319,902000,urbain_dense,synthetic
+2021,10,Casablanca-Settat,2308,2839,40,110,2689,2163,145,902000,urbain_dense,synthetic
+2021,11,Casablanca-Settat,2105,2594,36,107,2451,1893,212,902000,urbain_dense,synthetic
+2021,12,Casablanca-Settat,2532,3173,36,112,3025,2201,331,902000,urbain_dense,synthetic
+2021,1,Rabat-Salé-Kénitra,1239,1670,17,72,1581,1026,213,594000,urbain_dense,synthetic
+2021,2,Rabat-Salé-Kénitra,1242,1504,24,50,1430,1037,205,594000,urbain_dense,synthetic
+2021,3,Rabat-Salé-Kénitra,1508,1961,29,76,1856,1273,235,594000,urbain_dense,synthetic
+2021,4,Rabat-Salé-Kénitra,1434,1911,17,71,1823,1156,278,594000,urbain_dense,synthetic
+2021,5,Rabat-Salé-Kénitra,1480,1904,33,73,1798,1406,74,594000,urbain_dense,synthetic
+2021,6,Rabat-Salé-Kénitra,1450,1883,31,65,1787,1304,146,594000,urbain_dense,synthetic
+2021,7,Rabat-Salé-Kénitra,1644,2118,43,76,1999,1467,177,594000,urbain_dense,synthetic
+2021,8,Rabat-Salé-Kénitra,2014,2621,43,107,2471,1651,363,594000,urbain_dense,synthetic
+2021,9,Rabat-Salé-Kénitra,1866,2524,46,82,2396,1610,256,594000,urbain_dense,synthetic
+2021,10,Rabat-Salé-Kénitra,1533,1969,29,76,1864,1292,241,594000,urbain_dense,synthetic
+2021,11,Rabat-Salé-Kénitra,1249,1655,27,57,1571,1126,123,594000,urbain_dense,synthetic
+2021,12,Rabat-Salé-Kénitra,1538,1986,31,104,1851,1313,225,594000,urbain_dense,synthetic
+2021,1,Marrakech-Safi,991,1330,31,69,1230,644,347,550000,mixte,synthetic
+2021,2,Marrakech-Safi,907,1411,27,74,1310,605,302,550000,mixte,synthetic
+2021,3,Marrakech-Safi,1037,1543,51,99,1393,657,380,550000,mixte,synthetic
+2021,4,Marrakech-Safi,1004,1479,39,102,1338,685,319,550000,mixte,synthetic
+2021,5,Marrakech-Safi,1072,1705,35,132,1538,701,371,550000,mixte,synthetic
+2021,6,Marrakech-Safi,959,1306,31,67,1208,637,322,550000,mixte,synthetic
+2021,7,Marrakech-Safi,1221,1755,53,117,1585,820,401,550000,mixte,synthetic
+2021,8,Marrakech-Safi,1231,1805,44,128,1633,823,408,550000,mixte,synthetic
+2021,9,Marrakech-Safi,1076,1591,34,110,1447,795,281,550000,mixte,synthetic
+2021,10,Marrakech-Safi,1102,1532,44,110,1378,793,309,550000,mixte,synthetic
+2021,11,Marrakech-Safi,1071,1549,38,102,1409,684,387,550000,mixte,synthetic
+2021,12,Marrakech-Safi,1032,1515,41,90,1384,710,322,550000,mixte,synthetic
+2021,1,Fès-Meknès,947,1391,37,96,1258,692,255,528000,mixte,synthetic
+2021,2,Fès-Meknès,808,1205,31,65,1109,537,271,528000,mixte,synthetic
+2021,3,Fès-Meknès,971,1330,26,68,1236,669,302,528000,mixte,synthetic
+2021,4,Fès-Meknès,836,1192,29,62,1101,550,286,528000,mixte,synthetic
+2021,5,Fès-Meknès,1045,1525,45,77,1403,701,344,528000,mixte,synthetic
+2021,6,Fès-Meknès,1036,1467,38,90,1339,752,284,528000,mixte,synthetic
+2021,7,Fès-Meknès,1151,1617,36,82,1499,742,409,528000,mixte,synthetic
+2021,8,Fès-Meknès,1220,1732,49,116,1567,847,373,528000,mixte,synthetic
+2021,9,Fès-Meknès,1018,1458,32,97,1329,688,330,528000,mixte,synthetic
+2021,10,Fès-Meknès,1048,1527,47,101,1379,712,336,528000,mixte,synthetic
+2021,11,Fès-Meknès,982,1369,33,81,1255,705,277,528000,mixte,synthetic
+2021,12,Fès-Meknès,956,1369,39,91,1239,735,221,528000,mixte,synthetic
+2021,1,Tanger-Tétouan-Al Hoceïma,1166,1526,33,55,1438,1060,106,484000,urbain_dense,synthetic
+2021,2,Tanger-Tétouan-Al Hoceïma,1219,1587,23,58,1506,1055,164,484000,urbain_dense,synthetic
+2021,3,Tanger-Tétouan-Al Hoceïma,927,1228,15,42,1171,794,133,484000,urbain_dense,synthetic
+2021,4,Tanger-Tétouan-Al Hoceïma,1551,1864,33,66,1765,1419,132,484000,urbain_dense,synthetic
+2021,5,Tanger-Tétouan-Al Hoceïma,1322,1751,24,85,1642,1248,74,484000,urbain_dense,synthetic
+2021,6,Tanger-Tétouan-Al Hoceïma,1318,1663,27,60,1576,1129,189,484000,urbain_dense,synthetic
+2021,7,Tanger-Tétouan-Al Hoceïma,1588,1898,18,64,1816,1447,141,484000,urbain_dense,synthetic
+2021,8,Tanger-Tétouan-Al Hoceïma,1540,1891,42,52,1797,1295,245,484000,urbain_dense,synthetic
+2021,9,Tanger-Tétouan-Al Hoceïma,1276,1584,28,71,1485,1086,190,484000,urbain_dense,synthetic
+2021,10,Tanger-Tétouan-Al Hoceïma,1325,1691,29,69,1593,1187,138,484000,urbain_dense,synthetic
+2021,11,Tanger-Tétouan-Al Hoceïma,863,1058,19,49,990,728,135,484000,urbain_dense,synthetic
+2021,12,Tanger-Tétouan-Al Hoceïma,1358,1651,38,60,1553,1226,132,484000,urbain_dense,synthetic
+2021,1,Souss-Massa,574,814,24,60,730,357,217,352000,mixte,synthetic
+2021,2,Souss-Massa,621,856,23,39,794,437,184,352000,mixte,synthetic
+2021,3,Souss-Massa,657,938,24,51,863,438,219,352000,mixte,synthetic
+2021,4,Souss-Massa,758,1160,30,85,1045,507,251,352000,mixte,synthetic
+2021,5,Souss-Massa,665,983,20,69,894,466,199,352000,mixte,synthetic
+2021,6,Souss-Massa,566,872,28,57,787,396,170,352000,mixte,synthetic
+2021,7,Souss-Massa,786,1187,28,82,1077,510,276,352000,mixte,synthetic
+2021,8,Souss-Massa,744,1018,24,67,927,527,217,352000,mixte,synthetic
+2021,9,Souss-Massa,719,1065,22,67,976,526,193,352000,mixte,synthetic
+2021,10,Souss-Massa,639,918,23,56,839,414,225,352000,mixte,synthetic
+2021,11,Souss-Massa,569,818,18,51,749,368,201,352000,mixte,synthetic
+2021,12,Souss-Massa,641,950,24,48,878,436,205,352000,mixte,synthetic
+2021,1,Oriental,486,721,14,26,681,349,137,286000,mixte,synthetic
+2021,2,Oriental,357,543,13,35,495,240,117,286000,mixte,synthetic
+2021,3,Oriental,535,797,16,28,753,373,162,286000,mixte,synthetic
+2021,4,Oriental,514,737,15,39,683,364,150,286000,mixte,synthetic
+2021,5,Oriental,597,884,19,57,808,370,227,286000,mixte,synthetic
+2021,6,Oriental,573,879,23,57,799,416,157,286000,mixte,synthetic
+2021,7,Oriental,618,908,26,42,840,439,179,286000,mixte,synthetic
+2021,8,Oriental,629,905,30,52,823,401,228,286000,mixte,synthetic
+2021,9,Oriental,595,859,27,50,782,405,190,286000,mixte,synthetic
+2021,10,Oriental,496,728,15,42,671,328,168,286000,mixte,synthetic
+2021,11,Oriental,528,773,13,46,714,339,189,286000,mixte,synthetic
+2021,12,Oriental,548,803,28,39,736,366,182,286000,mixte,synthetic
+2021,1,Béni Mellal-Khénifra,305,546,15,52,479,122,183,272800,routier_rural,synthetic
+2021,2,Béni Mellal-Khénifra,379,658,26,75,557,159,220,272800,routier_rural,synthetic
+2021,3,Béni Mellal-Khénifra,333,573,19,59,495,136,197,272800,routier_rural,synthetic
+2021,4,Béni Mellal-Khénifra,281,463,18,48,397,110,171,272800,routier_rural,synthetic
+2021,5,Béni Mellal-Khénifra,348,581,17,61,503,138,210,272800,routier_rural,synthetic
+2021,6,Béni Mellal-Khénifra,375,662,34,57,571,147,228,272800,routier_rural,synthetic
+2021,7,Béni Mellal-Khénifra,298,504,19,51,434,125,173,272800,routier_rural,synthetic
+2021,8,Béni Mellal-Khénifra,388,637,23,59,555,171,217,272800,routier_rural,synthetic
+2021,9,Béni Mellal-Khénifra,366,609,20,60,529,142,224,272800,routier_rural,synthetic
+2021,10,Béni Mellal-Khénifra,404,656,31,74,551,157,247,272800,routier_rural,synthetic
+2021,11,Béni Mellal-Khénifra,337,586,29,57,500,138,199,272800,routier_rural,synthetic
+2021,12,Béni Mellal-Khénifra,436,724,35,68,621,176,260,272800,routier_rural,synthetic
+2021,1,Drâa-Tafilalet,265,459,20,38,401,108,157,198000,routier_rural,synthetic
+2021,2,Drâa-Tafilalet,138,240,5,14,221,59,79,198000,routier_rural,synthetic
+2021,3,Drâa-Tafilalet,238,414,24,59,331,95,143,198000,routier_rural,synthetic
+2021,4,Drâa-Tafilalet,258,434,14,48,372,103,155,198000,routier_rural,synthetic
+2021,5,Drâa-Tafilalet,277,462,19,56,387,115,162,198000,routier_rural,synthetic
+2021,6,Drâa-Tafilalet,286,496,21,62,413,122,164,198000,routier_rural,synthetic
+2021,7,Drâa-Tafilalet,295,509,25,53,431,114,181,198000,routier_rural,synthetic
+2021,8,Drâa-Tafilalet,290,503,17,50,436,124,166,198000,routier_rural,synthetic
+2021,9,Drâa-Tafilalet,257,428,13,47,368,106,151,198000,routier_rural,synthetic
+2021,10,Drâa-Tafilalet,275,481,17,48,416,110,165,198000,routier_rural,synthetic
+2021,11,Drâa-Tafilalet,249,430,29,35,366,100,149,198000,routier_rural,synthetic
+2021,12,Drâa-Tafilalet,311,545,28,43,474,128,183,198000,routier_rural,synthetic
+2021,1,Laâyoune-Sakia El Hamra,100,170,9,16,145,37,63,92400,routier_rural,synthetic
+2021,2,Laâyoune-Sakia El Hamra,125,215,7,21,187,54,71,92400,routier_rural,synthetic
+2021,3,Laâyoune-Sakia El Hamra,111,190,6,20,164,48,63,92400,routier_rural,synthetic
+2021,4,Laâyoune-Sakia El Hamra,120,205,5,14,186,49,71,92400,routier_rural,synthetic
+2021,5,Laâyoune-Sakia El Hamra,144,258,19,20,219,59,85,92400,routier_rural,synthetic
+2021,6,Laâyoune-Sakia El Hamra,129,212,11,14,187,51,78,92400,routier_rural,synthetic
+2021,7,Laâyoune-Sakia El Hamra,130,224,11,35,178,52,78,92400,routier_rural,synthetic
+2021,8,Laâyoune-Sakia El Hamra,166,295,20,26,249,68,98,92400,routier_rural,synthetic
+2021,9,Laâyoune-Sakia El Hamra,112,188,11,18,159,48,64,92400,routier_rural,synthetic
+2021,10,Laâyoune-Sakia El Hamra,120,207,11,15,181,47,73,92400,routier_rural,synthetic
+2021,11,Laâyoune-Sakia El Hamra,120,206,4,22,180,48,72,92400,routier_rural,synthetic
+2021,12,Laâyoune-Sakia El Hamra,127,216,8,20,188,50,77,92400,routier_rural,synthetic
+2021,1,Guelmim-Oued Noun,89,158,6,18,134,35,54,79200,routier_rural,synthetic
+2021,2,Guelmim-Oued Noun,92,149,7,16,126,38,54,79200,routier_rural,synthetic
+2021,3,Guelmim-Oued Noun,106,187,5,29,153,43,63,79200,routier_rural,synthetic
+2021,4,Guelmim-Oued Noun,97,166,7,23,136,36,61,79200,routier_rural,synthetic
+2021,5,Guelmim-Oued Noun,94,154,5,14,135,42,52,79200,routier_rural,synthetic
+2021,6,Guelmim-Oued Noun,132,219,5,15,199,50,82,79200,routier_rural,synthetic
+2021,7,Guelmim-Oued Noun,118,203,7,21,175,44,74,79200,routier_rural,synthetic
+2021,8,Guelmim-Oued Noun,133,228,5,25,198,54,79,79200,routier_rural,synthetic
+2021,9,Guelmim-Oued Noun,116,205,8,13,184,51,65,79200,routier_rural,synthetic
+2021,10,Guelmim-Oued Noun,128,229,9,17,203,50,78,79200,routier_rural,synthetic
+2021,11,Guelmim-Oued Noun,104,175,10,10,155,46,58,79200,routier_rural,synthetic
+2021,12,Guelmim-Oued Noun,116,198,7,13,178,43,73,79200,routier_rural,synthetic
+2021,1,Dakhla-Oued Ed-Dahab,60,107,1,14,92,24,36,61600,routier_rural,synthetic
+2021,2,Dakhla-Oued Ed-Dahab,78,137,4,13,120,32,46,61600,routier_rural,synthetic
+2021,3,Dakhla-Oued Ed-Dahab,73,125,5,13,107,29,44,61600,routier_rural,synthetic
+2021,4,Dakhla-Oued Ed-Dahab,85,151,4,12,135,33,52,61600,routier_rural,synthetic
+2021,5,Dakhla-Oued Ed-Dahab,93,151,11,12,128,39,54,61600,routier_rural,synthetic
+2021,6,Dakhla-Oued Ed-Dahab,100,168,8,14,146,40,60,61600,routier_rural,synthetic
+2021,7,Dakhla-Oued Ed-Dahab,110,189,9,20,160,44,66,61600,routier_rural,synthetic
+2021,8,Dakhla-Oued Ed-Dahab,93,162,10,10,142,40,53,61600,routier_rural,synthetic
+2021,9,Dakhla-Oued Ed-Dahab,81,139,6,14,119,33,48,61600,routier_rural,synthetic
+2021,10,Dakhla-Oued Ed-Dahab,80,129,9,5,115,32,48,61600,routier_rural,synthetic
+2021,11,Dakhla-Oued Ed-Dahab,66,116,4,8,104,26,40,61600,routier_rural,synthetic
+2021,12,Dakhla-Oued Ed-Dahab,66,108,9,7,92,25,41,61600,routier_rural,synthetic
+2022,1,Casablanca-Settat,2262,2866,25,75,2766,1714,548,942590,urbain_dense,synthetic
+2022,2,Casablanca-Settat,2069,2690,28,125,2537,1855,214,942590,urbain_dense,synthetic
+2022,3,Casablanca-Settat,1963,2510,41,75,2394,1753,210,942590,urbain_dense,synthetic
+2022,4,Casablanca-Settat,1997,2448,41,101,2306,1897,100,942590,urbain_dense,synthetic
+2022,5,Casablanca-Settat,2647,3282,43,121,3118,2209,438,942590,urbain_dense,synthetic
+2022,6,Casablanca-Settat,3219,4102,69,156,3877,3058,161,942590,urbain_dense,synthetic
+2022,7,Casablanca-Settat,2929,3711,72,118,3521,2689,240,942590,urbain_dense,synthetic
+2022,8,Casablanca-Settat,2717,3271,44,124,3103,2457,260,942590,urbain_dense,synthetic
+2022,9,Casablanca-Settat,2591,2945,67,114,2764,2291,300,942590,urbain_dense,synthetic
+2022,10,Casablanca-Settat,2808,3499,58,152,3289,2240,568,942590,urbain_dense,synthetic
+2022,11,Casablanca-Settat,2798,3512,59,127,3326,2542,256,942590,urbain_dense,synthetic
+2022,12,Casablanca-Settat,2613,3139,64,145,2930,2482,131,942590,urbain_dense,synthetic
+2022,1,Rabat-Salé-Kénitra,1643,2085,38,81,1966,1380,263,620730,urbain_dense,synthetic
+2022,2,Rabat-Salé-Kénitra,1545,1956,39,63,1854,1376,169,620730,urbain_dense,synthetic
+2022,3,Rabat-Salé-Kénitra,1531,1864,44,89,1731,1254,277,620730,urbain_dense,synthetic
+2022,4,Rabat-Salé-Kénitra,1846,2502,30,107,2365,1666,180,620730,urbain_dense,synthetic
+2022,5,Rabat-Salé-Kénitra,1638,2284,27,88,2169,1511,127,620730,urbain_dense,synthetic
+2022,6,Rabat-Salé-Kénitra,1555,2067,28,83,1956,1271,284,620730,urbain_dense,synthetic
+2022,7,Rabat-Salé-Kénitra,1478,1724,29,70,1625,1206,272,620730,urbain_dense,synthetic
+2022,8,Rabat-Salé-Kénitra,1787,2297,44,93,2160,1598,189,620730,urbain_dense,synthetic
+2022,9,Rabat-Salé-Kénitra,1707,2093,31,79,1983,1416,291,620730,urbain_dense,synthetic
+2022,10,Rabat-Salé-Kénitra,1753,2225,24,85,2116,1665,88,620730,urbain_dense,synthetic
+2022,11,Rabat-Salé-Kénitra,1551,1830,26,45,1759,1177,374,620730,urbain_dense,synthetic
+2022,12,Rabat-Salé-Kénitra,1678,2248,41,90,2117,1518,160,620730,urbain_dense,synthetic
+2022,1,Marrakech-Safi,1050,1433,40,78,1315,710,340,574750,mixte,synthetic
+2022,2,Marrakech-Safi,1117,1650,43,105,1502,737,380,574750,mixte,synthetic
+2022,3,Marrakech-Safi,1017,1513,36,88,1389,696,321,574750,mixte,synthetic
+2022,4,Marrakech-Safi,994,1383,35,88,1260,677,317,574750,mixte,synthetic
+2022,5,Marrakech-Safi,1109,1538,43,88,1407,748,361,574750,mixte,synthetic
+2022,6,Marrakech-Safi,1229,1637,44,103,1490,778,451,574750,mixte,synthetic
+2022,7,Marrakech-Safi,1063,1554,31,100,1423,671,392,574750,mixte,synthetic
+2022,8,Marrakech-Safi,1236,1778,49,103,1626,839,397,574750,mixte,synthetic
+2022,9,Marrakech-Safi,1158,1576,46,92,1438,789,369,574750,mixte,synthetic
+2022,10,Marrakech-Safi,1208,1610,60,93,1457,771,437,574750,mixte,synthetic
+2022,11,Marrakech-Safi,953,1433,31,69,1333,641,312,574750,mixte,synthetic
+2022,12,Marrakech-Safi,990,1467,45,59,1363,713,277,574750,mixte,synthetic
+2022,1,Fès-Meknès,956,1411,47,65,1299,663,293,551760,mixte,synthetic
+2022,2,Fès-Meknès,752,1180,38,61,1081,519,233,551760,mixte,synthetic
+2022,3,Fès-Meknès,939,1285,34,79,1172,606,333,551760,mixte,synthetic
+2022,4,Fès-Meknès,987,1404,39,80,1285,653,334,551760,mixte,synthetic
+2022,5,Fès-Meknès,902,1315,32,71,1212,620,282,551760,mixte,synthetic
+2022,6,Fès-Meknès,974,1384,31,56,1297,629,345,551760,mixte,synthetic
+2022,7,Fès-Meknès,1225,1694,48,112,1534,913,312,551760,mixte,synthetic
+2022,8,Fès-Meknès,1382,2008,61,134,1813,930,452,551760,mixte,synthetic
+2022,9,Fès-Meknès,927,1335,36,76,1223,677,250,551760,mixte,synthetic
+2022,10,Fès-Meknès,1130,1610,31,102,1477,811,319,551760,mixte,synthetic
+2022,11,Fès-Meknès,1076,1518,42,78,1398,726,350,551760,mixte,synthetic
+2022,12,Fès-Meknès,982,1401,37,88,1276,705,277,551760,mixte,synthetic
+2022,1,Tanger-Tétouan-Al Hoceïma,1246,1525,22,62,1441,963,283,505780,urbain_dense,synthetic
+2022,2,Tanger-Tétouan-Al Hoceïma,1029,1374,22,46,1306,830,199,505780,urbain_dense,synthetic
+2022,3,Tanger-Tétouan-Al Hoceïma,1258,1493,30,50,1413,1076,182,505780,urbain_dense,synthetic
+2022,4,Tanger-Tétouan-Al Hoceïma,1235,1562,23,64,1475,1113,122,505780,urbain_dense,synthetic
+2022,5,Tanger-Tétouan-Al Hoceïma,1351,1597,33,52,1512,1199,152,505780,urbain_dense,synthetic
+2022,6,Tanger-Tétouan-Al Hoceïma,1307,1704,41,50,1613,1220,87,505780,urbain_dense,synthetic
+2022,7,Tanger-Tétouan-Al Hoceïma,1601,2118,27,102,1989,1330,271,505780,urbain_dense,synthetic
+2022,8,Tanger-Tétouan-Al Hoceïma,1591,2037,39,97,1901,1257,334,505780,urbain_dense,synthetic
+2022,9,Tanger-Tétouan-Al Hoceïma,1369,1797,15,66,1716,1163,206,505780,urbain_dense,synthetic
+2022,10,Tanger-Tétouan-Al Hoceïma,1300,1573,24,75,1474,1203,97,505780,urbain_dense,synthetic
+2022,11,Tanger-Tétouan-Al Hoceïma,1285,1688,22,63,1603,1099,186,505780,urbain_dense,synthetic
+2022,12,Tanger-Tétouan-Al Hoceïma,1308,1554,32,51,1471,1057,251,505780,urbain_dense,synthetic
+2022,1,Souss-Massa,701,1020,32,51,937,458,243,367840,mixte,synthetic
+2022,2,Souss-Massa,544,772,9,31,732,350,194,367840,mixte,synthetic
+2022,3,Souss-Massa,637,919,34,50,835,370,267,367840,mixte,synthetic
+2022,4,Souss-Massa,791,1187,19,71,1097,565,226,367840,mixte,synthetic
+2022,5,Souss-Massa,574,798,24,49,725,405,169,367840,mixte,synthetic
+2022,6,Souss-Massa,601,910,29,31,850,385,216,367840,mixte,synthetic
+2022,7,Souss-Massa,745,1083,33,49,1001,484,261,367840,mixte,synthetic
+2022,8,Souss-Massa,741,1008,39,54,915,497,244,367840,mixte,synthetic
+2022,9,Souss-Massa,687,986,26,58,902,473,214,367840,mixte,synthetic
+2022,10,Souss-Massa,706,1015,24,51,940,448,258,367840,mixte,synthetic
+2022,11,Souss-Massa,728,1112,12,69,1031,496,232,367840,mixte,synthetic
+2022,12,Souss-Massa,735,1073,16,67,990,510,225,367840,mixte,synthetic
+2022,1,Oriental,559,813,22,60,731,372,187,298870,mixte,synthetic
+2022,2,Oriental,468,645,14,38,593,337,131,298870,mixte,synthetic
+2022,3,Oriental,589,873,28,67,778,400,189,298870,mixte,synthetic
+2022,4,Oriental,527,764,27,41,696,334,193,298870,mixte,synthetic
+2022,5,Oriental,495,722,24,46,652,339,156,298870,mixte,synthetic
+2022,6,Oriental,651,911,19,60,832,485,166,298870,mixte,synthetic
+2022,7,Oriental,599,888,24,49,815,431,168,298870,mixte,synthetic
+2022,8,Oriental,875,1189,24,72,1093,606,269,298870,mixte,synthetic
+2022,9,Oriental,576,834,22,57,755,364,212,298870,mixte,synthetic
+2022,10,Oriental,453,643,9,26,608,275,178,298870,mixte,synthetic
+2022,11,Oriental,490,682,11,40,631,336,154,298870,mixte,synthetic
+2022,12,Oriental,656,954,24,57,873,406,250,298870,mixte,synthetic
+2022,1,Béni Mellal-Khénifra,412,724,27,82,615,167,245,285076,routier_rural,synthetic
+2022,2,Béni Mellal-Khénifra,351,607,26,62,519,141,210,285076,routier_rural,synthetic
+2022,3,Béni Mellal-Khénifra,376,647,27,59,561,152,224,285076,routier_rural,synthetic
+2022,4,Béni Mellal-Khénifra,471,801,30,93,678,191,280,285076,routier_rural,synthetic
+2022,5,Béni Mellal-Khénifra,431,761,29,59,673,179,252,285076,routier_rural,synthetic
+2022,6,Béni Mellal-Khénifra,365,638,29,74,535,139,226,285076,routier_rural,synthetic
+2022,7,Béni Mellal-Khénifra,499,839,33,80,726,197,302,285076,routier_rural,synthetic
+2022,8,Béni Mellal-Khénifra,385,671,25,61,585,170,215,285076,routier_rural,synthetic
+2022,9,Béni Mellal-Khénifra,408,666,32,64,570,180,228,285076,routier_rural,synthetic
+2022,10,Béni Mellal-Khénifra,410,705,29,72,604,164,246,285076,routier_rural,synthetic
+2022,11,Béni Mellal-Khénifra,355,607,24,68,515,139,216,285076,routier_rural,synthetic
+2022,12,Béni Mellal-Khénifra,445,746,29,78,639,172,273,285076,routier_rural,synthetic
+2022,1,Drâa-Tafilalet,214,369,17,27,325,80,134,206910,routier_rural,synthetic
+2022,2,Drâa-Tafilalet,287,493,13,50,430,122,165,206910,routier_rural,synthetic
+2022,3,Drâa-Tafilalet,243,423,13,45,365,97,146,206910,routier_rural,synthetic
+2022,4,Drâa-Tafilalet,310,543,23,32,488,126,184,206910,routier_rural,synthetic
+2022,5,Drâa-Tafilalet,294,470,29,48,393,120,174,206910,routier_rural,synthetic
+2022,6,Drâa-Tafilalet,317,515,28,47,440,131,186,206910,routier_rural,synthetic
+2022,7,Drâa-Tafilalet,348,576,37,59,480,147,201,206910,routier_rural,synthetic
+2022,8,Drâa-Tafilalet,332,582,27,61,494,136,196,206910,routier_rural,synthetic
+2022,9,Drâa-Tafilalet,325,577,23,63,491,127,198,206910,routier_rural,synthetic
+2022,10,Drâa-Tafilalet,253,439,13,35,391,108,145,206910,routier_rural,synthetic
+2022,11,Drâa-Tafilalet,271,484,14,50,420,121,150,206910,routier_rural,synthetic
+2022,12,Drâa-Tafilalet,288,511,20,57,434,102,186,206910,routier_rural,synthetic
+2022,1,Laâyoune-Sakia El Hamra,138,231,12,15,204,55,83,96558,routier_rural,synthetic
+2022,2,Laâyoune-Sakia El Hamra,108,190,14,14,162,46,62,96558,routier_rural,synthetic
+2022,3,Laâyoune-Sakia El Hamra,122,214,2,17,195,47,75,96558,routier_rural,synthetic
+2022,4,Laâyoune-Sakia El Hamra,149,260,12,31,217,56,93,96558,routier_rural,synthetic
+2022,5,Laâyoune-Sakia El Hamra,101,179,6,22,151,38,63,96558,routier_rural,synthetic
+2022,6,Laâyoune-Sakia El Hamra,131,235,10,26,199,50,81,96558,routier_rural,synthetic
+2022,7,Laâyoune-Sakia El Hamra,160,274,8,40,226,66,94,96558,routier_rural,synthetic
+2022,8,Laâyoune-Sakia El Hamra,139,237,12,26,199,54,85,96558,routier_rural,synthetic
+2022,9,Laâyoune-Sakia El Hamra,145,254,10,31,213,52,93,96558,routier_rural,synthetic
+2022,10,Laâyoune-Sakia El Hamra,141,236,9,14,213,56,85,96558,routier_rural,synthetic
+2022,11,Laâyoune-Sakia El Hamra,114,201,10,23,168,44,70,96558,routier_rural,synthetic
+2022,12,Laâyoune-Sakia El Hamra,113,180,8,12,160,49,64,96558,routier_rural,synthetic
+2022,1,Guelmim-Oued Noun,83,148,7,12,129,34,49,82764,routier_rural,synthetic
+2022,2,Guelmim-Oued Noun,72,129,4,9,116,30,42,82764,routier_rural,synthetic
+2022,3,Guelmim-Oued Noun,131,237,9,18,210,50,81,82764,routier_rural,synthetic
+2022,4,Guelmim-Oued Noun,111,185,10,12,163,44,67,82764,routier_rural,synthetic
+2022,5,Guelmim-Oued Noun,115,202,9,21,172,45,70,82764,routier_rural,synthetic
+2022,6,Guelmim-Oued Noun,110,186,11,23,152,42,68,82764,routier_rural,synthetic
+2022,7,Guelmim-Oued Noun,121,204,8,11,185,45,76,82764,routier_rural,synthetic
+2022,8,Guelmim-Oued Noun,110,185,6,13,166,47,63,82764,routier_rural,synthetic
+2022,9,Guelmim-Oued Noun,124,210,13,26,171,47,77,82764,routier_rural,synthetic
+2022,10,Guelmim-Oued Noun,112,196,7,26,163,43,69,82764,routier_rural,synthetic
+2022,11,Guelmim-Oued Noun,108,185,2,18,165,46,62,82764,routier_rural,synthetic
+2022,12,Guelmim-Oued Noun,119,209,7,19,183,53,66,82764,routier_rural,synthetic
+2022,1,Dakhla-Oued Ed-Dahab,78,138,3,12,123,33,45,64372,routier_rural,synthetic
+2022,2,Dakhla-Oued Ed-Dahab,80,143,7,15,121,32,48,64372,routier_rural,synthetic
+2022,3,Dakhla-Oued Ed-Dahab,77,135,7,14,114,31,46,64372,routier_rural,synthetic
+2022,4,Dakhla-Oued Ed-Dahab,99,169,8,15,146,41,58,64372,routier_rural,synthetic
+2022,5,Dakhla-Oued Ed-Dahab,87,152,2,15,135,37,50,64372,routier_rural,synthetic
+2022,6,Dakhla-Oued Ed-Dahab,85,147,6,16,125,36,49,64372,routier_rural,synthetic
+2022,7,Dakhla-Oued Ed-Dahab,89,155,5,15,135,35,54,64372,routier_rural,synthetic
+2022,8,Dakhla-Oued Ed-Dahab,109,185,3,19,163,45,64,64372,routier_rural,synthetic
+2022,9,Dakhla-Oued Ed-Dahab,73,117,7,10,100,26,47,64372,routier_rural,synthetic
+2022,10,Dakhla-Oued Ed-Dahab,95,165,10,23,132,41,54,64372,routier_rural,synthetic
+2022,11,Dakhla-Oued Ed-Dahab,92,160,5,11,144,41,51,64372,routier_rural,synthetic
+2022,12,Dakhla-Oued Ed-Dahab,99,169,12,16,141,38,61,64372,routier_rural,synthetic
+2023,1,Casablanca-Settat,2634,3360,56,148,3156,2328,306,985007,urbain_dense,synthetic
+2023,2,Casablanca-Settat,2555,3403,57,136,3210,2271,284,985007,urbain_dense,synthetic
+2023,3,Casablanca-Settat,2726,3261,46,142,3073,2176,550,985007,urbain_dense,synthetic
+2023,4,Casablanca-Settat,2302,2867,52,120,2695,2010,292,985007,urbain_dense,synthetic
+2023,5,Casablanca-Settat,2974,3976,68,162,3746,2704,270,985007,urbain_dense,synthetic
+2023,6,Casablanca-Settat,2469,3042,54,152,2836,2117,352,985007,urbain_dense,synthetic
+2023,7,Casablanca-Settat,2957,3808,77,161,3570,2526,431,985007,urbain_dense,synthetic
+2023,8,Casablanca-Settat,3002,3790,59,130,3601,2589,413,985007,urbain_dense,synthetic
+2023,9,Casablanca-Settat,2536,3428,52,137,3239,2272,264,985007,urbain_dense,synthetic
+2023,10,Casablanca-Settat,2976,3992,55,146,3791,2424,552,985007,urbain_dense,synthetic
+2023,11,Casablanca-Settat,2425,2872,39,84,2749,2095,330,985007,urbain_dense,synthetic
+2023,12,Casablanca-Settat,3103,4101,68,176,3857,2785,318,985007,urbain_dense,synthetic
+2023,1,Rabat-Salé-Kénitra,1043,1332,26,60,1246,911,132,648663,urbain_dense,synthetic
+2023,2,Rabat-Salé-Kénitra,1467,1798,32,77,1689,1303,164,648663,urbain_dense,synthetic
+2023,3,Rabat-Salé-Kénitra,1486,1889,37,76,1776,1223,263,648663,urbain_dense,synthetic
+2023,4,Rabat-Salé-Kénitra,1950,2414,33,75,2306,1806,144,648663,urbain_dense,synthetic
+2023,5,Rabat-Salé-Kénitra,1616,2100,41,67,1992,1499,117,648663,urbain_dense,synthetic
+2023,6,Rabat-Salé-Kénitra,1509,1997,33,86,1878,1387,122,648663,urbain_dense,synthetic
+2023,7,Rabat-Salé-Kénitra,1774,2343,39,107,2197,1542,232,648663,urbain_dense,synthetic
+2023,8,Rabat-Salé-Kénitra,1885,2369,44,103,2222,1604,281,648663,urbain_dense,synthetic
+2023,9,Rabat-Salé-Kénitra,1816,2325,34,88,2203,1716,100,648663,urbain_dense,synthetic
+2023,10,Rabat-Salé-Kénitra,1652,2170,34,99,2037,1407,245,648663,urbain_dense,synthetic
+2023,11,Rabat-Salé-Kénitra,1527,1889,27,68,1794,1362,165,648663,urbain_dense,synthetic
+2023,12,Rabat-Salé-Kénitra,1503,1892,25,66,1801,1226,277,648663,urbain_dense,synthetic
+2023,1,Marrakech-Safi,1134,1661,41,104,1516,767,367,600614,mixte,synthetic
+2023,2,Marrakech-Safi,1201,1799,44,101,1654,839,362,600614,mixte,synthetic
+2023,3,Marrakech-Safi,1117,1680,48,101,1531,736,381,600614,mixte,synthetic
+2023,4,Marrakech-Safi,1221,1853,50,107,1696,816,405,600614,mixte,synthetic
+2023,5,Marrakech-Safi,1055,1463,35,87,1341,693,362,600614,mixte,synthetic
+2023,6,Marrakech-Safi,1051,1454,24,82,1348,726,325,600614,mixte,synthetic
+2023,7,Marrakech-Safi,1421,2082,68,114,1900,950,471,600614,mixte,synthetic
+2023,8,Marrakech-Safi,1198,1698,44,81,1573,779,419,600614,mixte,synthetic
+2023,9,Marrakech-Safi,1285,1828,41,90,1697,875,410,600614,mixte,synthetic
+2023,10,Marrakech-Safi,995,1521,43,111,1367,652,343,600614,mixte,synthetic
+2023,11,Marrakech-Safi,1105,1617,37,79,1501,784,321,600614,mixte,synthetic
+2023,12,Marrakech-Safi,1372,1868,53,126,1689,934,438,600614,mixte,synthetic
+2023,1,Fès-Meknès,970,1463,35,81,1347,649,321,576589,mixte,synthetic
+2023,2,Fès-Meknès,693,1023,21,56,946,441,252,576589,mixte,synthetic
+2023,3,Fès-Meknès,1043,1428,38,92,1298,707,336,576589,mixte,synthetic
+2023,4,Fès-Meknès,1075,1516,44,60,1412,724,351,576589,mixte,synthetic
+2023,5,Fès-Meknès,1154,1686,38,122,1526,782,372,576589,mixte,synthetic
+2023,6,Fès-Meknès,1445,2263,58,123,2082,1016,429,576589,mixte,synthetic
+2023,7,Fès-Meknès,1511,2369,51,141,2177,995,516,576589,mixte,synthetic
+2023,8,Fès-Meknès,1411,1901,42,110,1749,923,488,576589,mixte,synthetic
+2023,9,Fès-Meknès,1112,1606,52,97,1457,797,315,576589,mixte,synthetic
+2023,10,Fès-Meknès,1159,1676,42,101,1533,769,390,576589,mixte,synthetic
+2023,11,Fès-Meknès,1058,1581,38,108,1435,687,371,576589,mixte,synthetic
+2023,12,Fès-Meknès,1156,1648,54,79,1515,794,362,576589,mixte,synthetic
+2023,1,Tanger-Tétouan-Al Hoceïma,1578,2040,21,96,1923,1388,190,528540,urbain_dense,synthetic
+2023,2,Tanger-Tétouan-Al Hoceïma,961,1207,12,42,1153,826,135,528540,urbain_dense,synthetic
+2023,3,Tanger-Tétouan-Al Hoceïma,1400,1802,34,75,1693,1330,70,528540,urbain_dense,synthetic
+2023,4,Tanger-Tétouan-Al Hoceïma,1168,1612,29,66,1517,1068,100,528540,urbain_dense,synthetic
+2023,5,Tanger-Tétouan-Al Hoceïma,1550,1920,33,67,1820,1417,133,528540,urbain_dense,synthetic
+2023,6,Tanger-Tétouan-Al Hoceïma,1461,1809,35,53,1721,1301,160,528540,urbain_dense,synthetic
+2023,7,Tanger-Tétouan-Al Hoceïma,1631,2117,41,98,1978,1391,240,528540,urbain_dense,synthetic
+2023,8,Tanger-Tétouan-Al Hoceïma,1474,1965,25,71,1869,1400,74,528540,urbain_dense,synthetic
+2023,9,Tanger-Tétouan-Al Hoceïma,1367,1775,26,65,1684,1148,219,528540,urbain_dense,synthetic
+2023,10,Tanger-Tétouan-Al Hoceïma,1425,1768,28,100,1640,1210,215,528540,urbain_dense,synthetic
+2023,11,Tanger-Tétouan-Al Hoceïma,1274,1673,24,56,1593,1160,114,528540,urbain_dense,synthetic
+2023,12,Tanger-Tétouan-Al Hoceïma,1598,1966,29,65,1872,1455,143,528540,urbain_dense,synthetic
+2023,1,Souss-Massa,567,812,13,44,755,387,180,384393,mixte,synthetic
+2023,2,Souss-Massa,556,770,28,31,711,372,184,384393,mixte,synthetic
+2023,3,Souss-Massa,782,1146,33,70,1043,530,252,384393,mixte,synthetic
+2023,4,Souss-Massa,775,1141,25,54,1062,553,222,384393,mixte,synthetic
+2023,5,Souss-Massa,865,1214,25,70,1119,575,290,384393,mixte,synthetic
+2023,6,Souss-Massa,889,1267,38,71,1158,632,257,384393,mixte,synthetic
+2023,7,Souss-Massa,723,1057,23,66,968,471,252,384393,mixte,synthetic
+2023,8,Souss-Massa,717,1080,27,56,997,479,238,384393,mixte,synthetic
+2023,9,Souss-Massa,784,1102,25,52,1025,520,264,384393,mixte,synthetic
+2023,10,Souss-Massa,765,1097,20,69,1008,470,295,384393,mixte,synthetic
+2023,11,Souss-Massa,604,852,24,49,779,383,221,384393,mixte,synthetic
+2023,12,Souss-Massa,869,1284,30,83,1171,589,280,384393,mixte,synthetic
+2023,1,Oriental,516,801,25,48,728,360,156,312319,mixte,synthetic
+2023,2,Oriental,547,781,24,35,722,375,172,312319,mixte,synthetic
+2023,3,Oriental,634,898,16,59,823,424,210,312319,mixte,synthetic
+2023,4,Oriental,595,871,28,41,802,399,196,312319,mixte,synthetic
+2023,5,Oriental,609,870,17,44,809,424,185,312319,mixte,synthetic
+2023,6,Oriental,546,812,20,39,753,367,179,312319,mixte,synthetic
+2023,7,Oriental,692,971,26,69,876,452,240,312319,mixte,synthetic
+2023,8,Oriental,658,995,15,60,920,446,212,312319,mixte,synthetic
+2023,9,Oriental,461,679,14,34,631,290,171,312319,mixte,synthetic
+2023,10,Oriental,558,826,13,58,755,384,174,312319,mixte,synthetic
+2023,11,Oriental,580,838,29,47,762,379,201,312319,mixte,synthetic
+2023,12,Oriental,558,783,21,34,728,387,171,312319,mixte,synthetic
+2023,1,Béni Mellal-Khénifra,395,649,29,54,566,146,249,297904,routier_rural,synthetic
+2023,2,Béni Mellal-Khénifra,345,595,20,56,519,139,206,297904,routier_rural,synthetic
+2023,3,Béni Mellal-Khénifra,429,749,22,104,623,173,256,297904,routier_rural,synthetic
+2023,4,Béni Mellal-Khénifra,335,577,26,58,493,131,204,297904,routier_rural,synthetic
+2023,5,Béni Mellal-Khénifra,455,746,32,76,638,184,271,297904,routier_rural,synthetic
+2023,6,Béni Mellal-Khénifra,370,638,26,56,556,152,218,297904,routier_rural,synthetic
+2023,7,Béni Mellal-Khénifra,551,973,35,66,872,226,325,297904,routier_rural,synthetic
+2023,8,Béni Mellal-Khénifra,391,668,31,64,573,167,224,297904,routier_rural,synthetic
+2023,9,Béni Mellal-Khénifra,449,774,23,76,675,177,272,297904,routier_rural,synthetic
+2023,10,Béni Mellal-Khénifra,408,723,33,76,614,174,234,297904,routier_rural,synthetic
+2023,11,Béni Mellal-Khénifra,400,720,24,66,630,152,248,297904,routier_rural,synthetic
+2023,12,Béni Mellal-Khénifra,445,789,19,89,681,177,268,297904,routier_rural,synthetic
+2023,1,Drâa-Tafilalet,263,452,27,46,379,113,150,216221,routier_rural,synthetic
+2023,2,Drâa-Tafilalet,262,449,17,51,381,98,164,216221,routier_rural,synthetic
+2023,3,Drâa-Tafilalet,303,508,20,53,435,128,175,216221,routier_rural,synthetic
+2023,4,Drâa-Tafilalet,259,430,21,43,366,102,157,216221,routier_rural,synthetic
+2023,5,Drâa-Tafilalet,287,481,26,55,400,114,173,216221,routier_rural,synthetic
+2023,6,Drâa-Tafilalet,346,574,26,59,489,144,202,216221,routier_rural,synthetic
+2023,7,Drâa-Tafilalet,339,550,17,43,490,127,212,216221,routier_rural,synthetic
+2023,8,Drâa-Tafilalet,355,616,30,67,519,136,219,216221,routier_rural,synthetic
+2023,9,Drâa-Tafilalet,279,505,18,46,441,109,170,216221,routier_rural,synthetic
+2023,10,Drâa-Tafilalet,270,477,13,72,392,108,162,216221,routier_rural,synthetic
+2023,11,Drâa-Tafilalet,295,519,12,58,449,115,180,216221,routier_rural,synthetic
+2023,12,Drâa-Tafilalet,290,516,18,47,451,118,172,216221,routier_rural,synthetic
+2023,1,Laâyoune-Sakia El Hamra,114,195,10,26,159,43,71,100903,routier_rural,synthetic
+2023,2,Laâyoune-Sakia El Hamra,133,236,13,23,200,53,80,100903,routier_rural,synthetic
+2023,3,Laâyoune-Sakia El Hamra,109,188,10,13,165,47,62,100903,routier_rural,synthetic
+2023,4,Laâyoune-Sakia El Hamra,130,213,13,19,181,56,74,100903,routier_rural,synthetic
+2023,5,Laâyoune-Sakia El Hamra,138,243,14,21,208,56,82,100903,routier_rural,synthetic
+2023,6,Laâyoune-Sakia El Hamra,136,233,13,20,200,53,83,100903,routier_rural,synthetic
+2023,7,Laâyoune-Sakia El Hamra,157,270,11,22,237,63,94,100903,routier_rural,synthetic
+2023,8,Laâyoune-Sakia El Hamra,163,264,9,16,239,62,101,100903,routier_rural,synthetic
+2023,9,Laâyoune-Sakia El Hamra,148,249,10,27,212,58,90,100903,routier_rural,synthetic
+2023,10,Laâyoune-Sakia El Hamra,119,207,11,28,168,49,70,100903,routier_rural,synthetic
+2023,11,Laâyoune-Sakia El Hamra,125,223,4,17,202,50,75,100903,routier_rural,synthetic
+2023,12,Laâyoune-Sakia El Hamra,126,211,5,16,190,52,74,100903,routier_rural,synthetic
+2023,1,Guelmim-Oued Noun,102,174,7,19,148,42,60,86488,routier_rural,synthetic
+2023,2,Guelmim-Oued Noun,99,166,5,10,151,41,58,86488,routier_rural,synthetic
+2023,3,Guelmim-Oued Noun,113,199,13,16,170,48,65,86488,routier_rural,synthetic
+2023,4,Guelmim-Oued Noun,116,200,8,20,172,53,63,86488,routier_rural,synthetic
+2023,5,Guelmim-Oued Noun,113,191,8,22,161,44,69,86488,routier_rural,synthetic
+2023,6,Guelmim-Oued Noun,99,173,7,21,145,36,63,86488,routier_rural,synthetic
+2023,7,Guelmim-Oued Noun,143,243,11,20,212,59,84,86488,routier_rural,synthetic
+2023,8,Guelmim-Oued Noun,129,220,9,21,190,47,82,86488,routier_rural,synthetic
+2023,9,Guelmim-Oued Noun,113,197,7,20,170,47,66,86488,routier_rural,synthetic
+2023,10,Guelmim-Oued Noun,121,205,11,10,184,50,71,86488,routier_rural,synthetic
+2023,11,Guelmim-Oued Noun,121,210,7,22,181,49,72,86488,routier_rural,synthetic
+2023,12,Guelmim-Oued Noun,97,175,3,14,158,39,58,86488,routier_rural,synthetic
+2023,1,Dakhla-Oued Ed-Dahab,97,174,6,19,149,36,61,67269,routier_rural,synthetic
+2023,2,Dakhla-Oued Ed-Dahab,76,133,7,9,117,29,47,67269,routier_rural,synthetic
+2023,3,Dakhla-Oued Ed-Dahab,83,131,10,10,111,33,50,67269,routier_rural,synthetic
+2023,4,Dakhla-Oued Ed-Dahab,92,155,9,13,133,36,56,67269,routier_rural,synthetic
+2023,5,Dakhla-Oued Ed-Dahab,84,151,6,14,131,36,48,67269,routier_rural,synthetic
+2023,6,Dakhla-Oued Ed-Dahab,92,157,5,18,134,37,55,67269,routier_rural,synthetic
+2023,7,Dakhla-Oued Ed-Dahab,88,150,5,14,131,36,52,67269,routier_rural,synthetic
+2023,8,Dakhla-Oued Ed-Dahab,109,186,11,15,160,44,65,67269,routier_rural,synthetic
+2023,9,Dakhla-Oued Ed-Dahab,111,190,7,18,165,43,68,67269,routier_rural,synthetic
+2023,10,Dakhla-Oued Ed-Dahab,95,161,7,13,141,36,59,67269,routier_rural,synthetic
+2023,11,Dakhla-Oued Ed-Dahab,84,139,5,17,117,36,48,67269,routier_rural,synthetic
+2023,12,Dakhla-Oued Ed-Dahab,77,138,9,12,117,31,46,67269,routier_rural,synthetic
+2024,1,Casablanca-Settat,2089,2715,47,81,2587,1866,223,1029332,urbain_dense,synthetic
+2024,2,Casablanca-Settat,2131,2647,49,105,2493,1851,280,1029332,urbain_dense,synthetic
+2024,3,Casablanca-Settat,2261,2774,42,110,2622,2148,113,1029332,urbain_dense,synthetic
+2024,4,Casablanca-Settat,2356,2836,48,101,2687,1908,448,1029332,urbain_dense,synthetic
+2024,5,Casablanca-Settat,2332,3267,42,116,3109,2027,305,1029332,urbain_dense,synthetic
+2024,6,Casablanca-Settat,2594,3362,54,132,3176,2284,310,1029332,urbain_dense,synthetic
+2024,7,Casablanca-Settat,3203,3978,73,114,3791,2974,229,1029332,urbain_dense,synthetic
+2024,8,Casablanca-Settat,3099,3984,54,144,3786,2823,276,1029332,urbain_dense,synthetic
+2024,9,Casablanca-Settat,3024,3862,71,121,3670,2652,372,1029332,urbain_dense,synthetic
+2024,10,Casablanca-Settat,2469,3104,34,113,2957,2060,409,1029332,urbain_dense,synthetic
+2024,11,Casablanca-Settat,2013,2509,41,100,2368,1837,176,1029332,urbain_dense,synthetic
+2024,12,Casablanca-Settat,2972,3600,65,134,3401,2673,299,1029332,urbain_dense,synthetic
+2024,1,Rabat-Salé-Kénitra,1755,2335,32,99,2204,1564,191,677853,urbain_dense,synthetic
+2024,2,Rabat-Salé-Kénitra,1629,2123,48,70,2005,1452,177,677853,urbain_dense,synthetic
+2024,3,Rabat-Salé-Kénitra,1740,2358,54,104,2200,1546,194,677853,urbain_dense,synthetic
+2024,4,Rabat-Salé-Kénitra,1735,2237,22,72,2143,1572,163,677853,urbain_dense,synthetic
+2024,5,Rabat-Salé-Kénitra,1597,1988,39,60,1889,1403,194,677853,urbain_dense,synthetic
+2024,6,Rabat-Salé-Kénitra,1489,1893,32,64,1797,1369,120,677853,urbain_dense,synthetic
+2024,7,Rabat-Salé-Kénitra,1900,2395,31,105,2259,1664,236,677853,urbain_dense,synthetic
+2024,8,Rabat-Salé-Kénitra,2008,2588,36,117,2435,1759,249,677853,urbain_dense,synthetic
+2024,9,Rabat-Salé-Kénitra,1326,1686,25,89,1572,1014,312,677853,urbain_dense,synthetic
+2024,10,Rabat-Salé-Kénitra,1612,2061,40,73,1948,1472,140,677853,urbain_dense,synthetic
+2024,11,Rabat-Salé-Kénitra,2002,2617,38,82,2497,1812,190,677853,urbain_dense,synthetic
+2024,12,Rabat-Salé-Kénitra,1837,2422,35,75,2312,1662,175,677853,urbain_dense,synthetic
+2024,1,Marrakech-Safi,988,1488,43,81,1364,650,338,627641,mixte,synthetic
+2024,2,Marrakech-Safi,1099,1588,40,103,1445,711,388,627641,mixte,synthetic
+2024,3,Marrakech-Safi,1234,1724,39,93,1592,833,401,627641,mixte,synthetic
+2024,4,Marrakech-Safi,1579,2447,48,156,2243,1152,427,627641,mixte,synthetic
+2024,5,Marrakech-Safi,1240,1820,44,122,1654,787,453,627641,mixte,synthetic
+2024,6,Marrakech-Safi,1036,1517,50,78,1389,726,310,627641,mixte,synthetic
+2024,7,Marrakech-Safi,1328,1786,42,95,1649,839,489,627641,mixte,synthetic
+2024,8,Marrakech-Safi,1688,2362,63,163,2136,1054,634,627641,mixte,synthetic
+2024,9,Marrakech-Safi,932,1376,39,107,1230,634,298,627641,mixte,synthetic
+2024,10,Marrakech-Safi,1281,1876,66,107,1703,873,408,627641,mixte,synthetic
+2024,11,Marrakech-Safi,1265,1868,53,142,1673,878,387,627641,mixte,synthetic
+2024,12,Marrakech-Safi,1291,1809,49,132,1628,887,404,627641,mixte,synthetic
+2024,1,Fès-Meknès,1046,1472,36,93,1343,710,336,602536,mixte,synthetic
+2024,2,Fès-Meknès,999,1435,41,64,1330,652,347,602536,mixte,synthetic
+2024,3,Fès-Meknès,1180,1689,42,120,1527,766,414,602536,mixte,synthetic
+2024,4,Fès-Meknès,1203,1764,40,129,1595,774,429,602536,mixte,synthetic
+2024,5,Fès-Meknès,1192,1774,47,107,1620,868,324,602536,mixte,synthetic
+2024,6,Fès-Meknès,839,1287,38,64,1185,582,257,602536,mixte,synthetic
+2024,7,Fès-Meknès,1203,1748,31,110,1607,800,403,602536,mixte,synthetic
+2024,8,Fès-Meknès,1442,2090,64,136,1890,864,578,602536,mixte,synthetic
+2024,9,Fès-Meknès,1195,1747,52,112,1583,791,404,602536,mixte,synthetic
+2024,10,Fès-Meknès,1004,1408,51,73,1284,702,302,602536,mixte,synthetic
+2024,11,Fès-Meknès,849,1194,40,67,1087,570,279,602536,mixte,synthetic
+2024,12,Fès-Meknès,921,1309,41,65,1203,629,292,602536,mixte,synthetic
+2024,1,Tanger-Tétouan-Al Hoceïma,1060,1401,23,48,1330,949,111,552324,urbain_dense,synthetic
+2024,2,Tanger-Tétouan-Al Hoceïma,1253,1466,26,60,1380,1017,236,552324,urbain_dense,synthetic
+2024,3,Tanger-Tétouan-Al Hoceïma,1233,1632,19,40,1573,1059,174,552324,urbain_dense,synthetic
+2024,4,Tanger-Tétouan-Al Hoceïma,1161,1513,25,55,1433,1007,154,552324,urbain_dense,synthetic
+2024,5,Tanger-Tétouan-Al Hoceïma,1509,1945,20,91,1834,1251,258,552324,urbain_dense,synthetic
+2024,6,Tanger-Tétouan-Al Hoceïma,1482,1862,26,61,1775,1387,95,552324,urbain_dense,synthetic
+2024,7,Tanger-Tétouan-Al Hoceïma,1474,1991,47,82,1862,1286,188,552324,urbain_dense,synthetic
+2024,8,Tanger-Tétouan-Al Hoceïma,1441,1896,36,73,1787,1173,268,552324,urbain_dense,synthetic
+2024,9,Tanger-Tétouan-Al Hoceïma,1420,1844,26,85,1733,1301,119,552324,urbain_dense,synthetic
+2024,10,Tanger-Tétouan-Al Hoceïma,1174,1376,19,56,1301,977,197,552324,urbain_dense,synthetic
+2024,11,Tanger-Tétouan-Al Hoceïma,1365,1747,30,53,1664,1297,68,552324,urbain_dense,synthetic
+2024,12,Tanger-Tétouan-Al Hoceïma,1369,1766,32,76,1658,1168,201,552324,urbain_dense,synthetic
+2024,1,Souss-Massa,754,1081,36,89,956,493,261,401690,mixte,synthetic
+2024,2,Souss-Massa,779,1139,27,70,1042,541,238,401690,mixte,synthetic
+2024,3,Souss-Massa,728,1117,23,61,1033,539,189,401690,mixte,synthetic
+2024,4,Souss-Massa,659,966,20,60,886,454,205,401690,mixte,synthetic
+2024,5,Souss-Massa,720,996,28,75,893,508,212,401690,mixte,synthetic
+2024,6,Souss-Massa,690,991,21,51,919,471,219,401690,mixte,synthetic
+2024,7,Souss-Massa,932,1387,34,74,1279,636,296,401690,mixte,synthetic
+2024,8,Souss-Massa,956,1352,32,89,1231,708,248,401690,mixte,synthetic
+2024,9,Souss-Massa,642,901,23,56,822,396,246,401690,mixte,synthetic
+2024,10,Souss-Massa,667,877,20,52,805,438,229,401690,mixte,synthetic
+2024,11,Souss-Massa,730,1075,28,65,982,489,241,401690,mixte,synthetic
+2024,12,Souss-Massa,847,1218,20,77,1121,581,266,401690,mixte,synthetic
+2024,1,Oriental,592,907,26,56,825,410,182,326374,mixte,synthetic
+2024,2,Oriental,476,708,15,34,659,331,145,326374,mixte,synthetic
+2024,3,Oriental,609,869,24,52,793,408,201,326374,mixte,synthetic
+2024,4,Oriental,644,944,32,63,849,439,205,326374,mixte,synthetic
+2024,5,Oriental,615,897,24,44,829,409,206,326374,mixte,synthetic
+2024,6,Oriental,638,903,27,55,821,412,226,326374,mixte,synthetic
+2024,7,Oriental,891,1294,34,77,1183,590,301,326374,mixte,synthetic
+2024,8,Oriental,757,1031,25,51,955,523,234,326374,mixte,synthetic
+2024,9,Oriental,542,773,19,55,699,368,174,326374,mixte,synthetic
+2024,10,Oriental,551,803,19,42,742,383,168,326374,mixte,synthetic
+2024,11,Oriental,543,763,10,42,711,339,204,326374,mixte,synthetic
+2024,12,Oriental,617,972,22,44,906,366,251,326374,mixte,synthetic
+2024,1,Béni Mellal-Khénifra,351,608,17,74,517,134,217,311310,routier_rural,synthetic
+2024,2,Béni Mellal-Khénifra,310,523,29,43,451,116,194,311310,routier_rural,synthetic
+2024,3,Béni Mellal-Khénifra,321,569,24,67,478,135,186,311310,routier_rural,synthetic
+2024,4,Béni Mellal-Khénifra,397,694,31,78,585,163,234,311310,routier_rural,synthetic
+2024,5,Béni Mellal-Khénifra,432,723,31,71,621,170,262,311310,routier_rural,synthetic
+2024,6,Béni Mellal-Khénifra,434,745,32,72,641,171,263,311310,routier_rural,synthetic
+2024,7,Béni Mellal-Khénifra,404,688,33,83,572,169,235,311310,routier_rural,synthetic
+2024,8,Béni Mellal-Khénifra,507,869,34,80,755,210,297,311310,routier_rural,synthetic
+2024,9,Béni Mellal-Khénifra,361,636,20,72,544,157,204,311310,routier_rural,synthetic
+2024,10,Béni Mellal-Khénifra,378,631,28,63,540,153,225,311310,routier_rural,synthetic
+2024,11,Béni Mellal-Khénifra,448,794,36,67,691,177,271,311310,routier_rural,synthetic
+2024,12,Béni Mellal-Khénifra,463,797,31,85,681,188,275,311310,routier_rural,synthetic
+2024,1,Drâa-Tafilalet,270,464,17,55,392,91,179,225951,routier_rural,synthetic
+2024,2,Drâa-Tafilalet,277,464,27,60,377,111,166,225951,routier_rural,synthetic
+2024,3,Drâa-Tafilalet,296,502,21,41,440,119,177,225951,routier_rural,synthetic
+2024,4,Drâa-Tafilalet,276,477,21,32,424,108,168,225951,routier_rural,synthetic
+2024,5,Drâa-Tafilalet,277,486,23,47,416,104,173,225951,routier_rural,synthetic
+2024,6,Drâa-Tafilalet,240,393,13,38,342,102,138,225951,routier_rural,synthetic
+2024,7,Drâa-Tafilalet,346,568,25,45,498,145,201,225951,routier_rural,synthetic
+2024,8,Drâa-Tafilalet,361,615,26,44,545,143,218,225951,routier_rural,synthetic
+2024,9,Drâa-Tafilalet,343,580,25,57,498,142,201,225951,routier_rural,synthetic
+2024,10,Drâa-Tafilalet,310,519,22,51,446,117,193,225951,routier_rural,synthetic
+2024,11,Drâa-Tafilalet,282,470,18,37,415,116,166,225951,routier_rural,synthetic
+2024,12,Drâa-Tafilalet,274,462,22,50,390,113,161,225951,routier_rural,synthetic
+2024,1,Laâyoune-Sakia El Hamra,104,174,5,17,152,44,60,105444,routier_rural,synthetic
+2024,2,Laâyoune-Sakia El Hamra,123,211,11,22,178,54,69,105444,routier_rural,synthetic
+2024,3,Laâyoune-Sakia El Hamra,148,250,12,29,209,61,87,105444,routier_rural,synthetic
+2024,4,Laâyoune-Sakia El Hamra,139,239,6,25,208,56,83,105444,routier_rural,synthetic
+2024,5,Laâyoune-Sakia El Hamra,155,268,9,38,221,65,90,105444,routier_rural,synthetic
+2024,6,Laâyoune-Sakia El Hamra,161,285,19,30,236,70,91,105444,routier_rural,synthetic
+2024,7,Laâyoune-Sakia El Hamra,164,284,12,16,256,62,102,105444,routier_rural,synthetic
+2024,8,Laâyoune-Sakia El Hamra,164,275,8,28,239,70,94,105444,routier_rural,synthetic
+2024,9,Laâyoune-Sakia El Hamra,146,259,9,23,227,53,93,105444,routier_rural,synthetic
+2024,10,Laâyoune-Sakia El Hamra,154,248,10,21,217,60,94,105444,routier_rural,synthetic
+2024,11,Laâyoune-Sakia El Hamra,138,232,15,21,196,52,86,105444,routier_rural,synthetic
+2024,12,Laâyoune-Sakia El Hamra,140,230,13,37,180,55,85,105444,routier_rural,synthetic
+2024,1,Guelmim-Oued Noun,99,175,10,14,151,40,59,90380,routier_rural,synthetic
+2024,2,Guelmim-Oued Noun,83,144,7,14,123,32,51,90380,routier_rural,synthetic
+2024,3,Guelmim-Oued Noun,122,206,9,25,172,51,71,90380,routier_rural,synthetic
+2024,4,Guelmim-Oued Noun,111,185,9,17,159,43,68,90380,routier_rural,synthetic
+2024,5,Guelmim-Oued Noun,125,204,9,30,165,51,74,90380,routier_rural,synthetic
+2024,6,Guelmim-Oued Noun,132,238,8,16,214,50,82,90380,routier_rural,synthetic
+2024,7,Guelmim-Oued Noun,125,210,8,21,181,47,78,90380,routier_rural,synthetic
+2024,8,Guelmim-Oued Noun,128,219,10,17,192,54,74,90380,routier_rural,synthetic
+2024,9,Guelmim-Oued Noun,132,233,3,19,211,51,81,90380,routier_rural,synthetic
+2024,10,Guelmim-Oued Noun,96,161,3,19,139,34,62,90380,routier_rural,synthetic
+2024,11,Guelmim-Oued Noun,127,218,12,16,190,51,76,90380,routier_rural,synthetic
+2024,12,Guelmim-Oued Noun,139,238,3,25,210,56,83,90380,routier_rural,synthetic
+2024,1,Dakhla-Oued Ed-Dahab,83,138,2,14,122,34,49,70296,routier_rural,synthetic
+2024,2,Dakhla-Oued Ed-Dahab,61,108,6,13,89,27,34,70296,routier_rural,synthetic
+2024,3,Dakhla-Oued Ed-Dahab,84,146,8,11,127,32,52,70296,routier_rural,synthetic
+2024,4,Dakhla-Oued Ed-Dahab,80,136,1,10,125,30,50,70296,routier_rural,synthetic
+2024,5,Dakhla-Oued Ed-Dahab,85,147,9,14,124,34,51,70296,routier_rural,synthetic
+2024,6,Dakhla-Oued Ed-Dahab,100,183,4,12,167,38,62,70296,routier_rural,synthetic
+2024,7,Dakhla-Oued Ed-Dahab,121,208,6,16,186,47,74,70296,routier_rural,synthetic
+2024,8,Dakhla-Oued Ed-Dahab,102,174,7,14,153,44,58,70296,routier_rural,synthetic
+2024,9,Dakhla-Oued Ed-Dahab,100,168,5,15,148,37,63,70296,routier_rural,synthetic
+2024,10,Dakhla-Oued Ed-Dahab,88,157,4,16,137,36,52,70296,routier_rural,synthetic
+2024,11,Dakhla-Oued Ed-Dahab,86,147,7,12,128,34,52,70296,routier_rural,synthetic
+2024,12,Dakhla-Oued Ed-Dahab,101,176,8,15,153,39,62,70296,routier_rural,synthetic
